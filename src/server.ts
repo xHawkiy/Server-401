@@ -1,9 +1,5 @@
 import { buildApp } from './app.js';
-import {
-  connectPrisma,
-  disconnectPrisma,
-  pingDatabase,
-} from './shared/config/prisma.js';
+import { connectPrisma, disconnectPrisma, pingDatabase } from './shared/config/prisma.js';
 import { env } from './shared/utils/env.js';
 import { loadEnv } from './shared/utils/loadEnv.js';
 

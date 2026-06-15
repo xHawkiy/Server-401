@@ -6,6 +6,6 @@ Canonical API docs by domain will live here.
 
 ### Health
 
-| Method | Path | Description |
-|--------|------|-------------|
-| `GET` | `/health` | Liveness + PostgreSQL connectivity check |
+| Method | Path      | Description                              |
+| ------ | --------- | ---------------------------------------- |
+| `GET`  | `/health` | Liveness + PostgreSQL connectivity check |

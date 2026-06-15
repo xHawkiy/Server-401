@@ -45,15 +45,15 @@ Returns **503** when the process is up but PostgreSQL is unreachable.
 
 ## Scripts
 
-| Script | Description |
-|--------|-------------|
-| `npm run dev` | Start dev server with hot reload |
-| `npm run build` | Compile TypeScript to `dist/` |
-| `npm start` | Run compiled production build |
-| `npm run typecheck` | Type-check without emitting |
-| `npm run db:generate` | Generate Prisma client |
-| `npm run db:push` | Push schema to database |
-| `npm run db:migrate` | Create and run migrations |
+| Script                | Description                      |
+| --------------------- | -------------------------------- |
+| `npm run dev`         | Start dev server with hot reload |
+| `npm run build`       | Compile TypeScript to `dist/`    |
+| `npm start`           | Run compiled production build    |
+| `npm run typecheck`   | Type-check without emitting      |
+| `npm run db:generate` | Generate Prisma client           |
+| `npm run db:push`     | Push schema to database          |
+| `npm run db:migrate`  | Create and run migrations        |
 
 ## Project layout
 

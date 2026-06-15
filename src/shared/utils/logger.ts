@@ -20,12 +20,9 @@ export function getFastifyLoggerConfig(): FastifyServerOptions['logger'] {
 
 export function createLogger(logger: FastifyBaseLogger) {
   return {
-    info: (message: string, meta?: Record<string, unknown>) =>
-      logger.info(meta ?? {}, message),
-    warn: (message: string, meta?: Record<string, unknown>) =>
-      logger.warn(meta ?? {}, message),
-    error: (message: string, meta?: Record<string, unknown>) =>
-      logger.error(meta ?? {}, message),
+    info: (message: string, meta?: Record<string, unknown>) => logger.info(meta ?? {}, message),
+    warn: (message: string, meta?: Record<string, unknown>) => logger.warn(meta ?? {}, message),
+    error: (message: string, meta?: Record<string, unknown>) => logger.error(meta ?? {}, message),
   };
 }
 

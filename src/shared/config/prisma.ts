@@ -34,8 +34,7 @@ function createPoolConfig(): pg.PoolConfig {
 }
 
 function createPrismaClient(): PrismaClient {
-  const pool =
-    globalForPrisma.pool ?? new pg.Pool(createPoolConfig());
+  const pool = globalForPrisma.pool ?? new pg.Pool(createPoolConfig());
 
   const adapter = new PrismaPg(pool);
   const client = new PrismaClient({ adapter });
@@ -71,10 +70,7 @@ export async function pingDatabase(): Promise<boolean> {
     return true;
   } catch (error) {
     if (process.env.NODE_ENV !== 'production') {
-      console.error(
-        'Database ping failed:',
-        error instanceof Error ? error.message : error,
-      );
+      console.error('Database ping failed:', error instanceof Error ? error.message : error);
     }
     return false;
   }
