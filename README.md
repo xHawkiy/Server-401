@@ -43,6 +43,12 @@ Example response (DB connected):
 
 Returns **503** when the process is up but PostgreSQL is unreachable.
 
+## Postman
+
+Import [`postman/Code-401_Backend.postman_collection.json`](postman/Code-401_Backend.postman_collection.json) into Postman. `baseUrl` defaults to `http://localhost:9000`.
+
+**Keep in sync:** any API route change must update the Postman collection in the same commit (see [`AGENTS.md`](AGENTS.md)).
+
 ## Scripts
 
 | Script                | Description                      |

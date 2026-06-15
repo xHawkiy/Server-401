@@ -1,0 +1,25 @@
+{
+  "info": {
+    "_postman_id": "c4010001-0000-4000-8000-000000000001",
+    "name": "Code-401 Backend",
+    "description": "API collection for Code-401 backend. Default `baseUrl` is `http://localhost:9000` (see `PORT` in `.env.development`).\n\n**Responses:** Success payloads use `{ \"success\": true, \"data\": ... }`. Errors use `{ \"success\": false, \"message\": \"...\" }`.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [{ "key": "baseUrl", "value": "http://localhost:9000" }],
+  "item": [
+    {
+      "name": "Health",
+      "item": [
+        {
+          "name": "Get Health",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/health",
+            "description": "Liveness + PostgreSQL connectivity. Returns 200 when the database is connected, 503 when disconnected."
+          }
+        }
+      ]
+    }
+  ]
+}
